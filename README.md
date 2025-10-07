@@ -1,4 +1,4 @@
-# AIPM Bootcamp – Day 4: AI-Powered User Research
+# AIPM Bootcamp – AI-Powered User Research
 
 !!! Do not make this repository public!!!
 
